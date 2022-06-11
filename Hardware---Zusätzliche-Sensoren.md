@@ -1,11 +1,11 @@
 # Anleitung zum erweitern des Rauchmelders mit zusätzlichen Sensoren
 
-Es wird keine Haftung bei beschädigung und fehlfunktionen des Melders übernommen !
+# Es wird keine Haftung bei beschädigung und fehlfunktionen des Melders übernommen !
 
 Diese Anleitung ist vollkommen optional und ist nicht notwendig,
 durch den einbau ist die Funktion nicht beeinträchtigt da genug Platz vorhanden ist.
 
-Material :
+## Material :
 
 4x 30cm 2x0,6 Adern
 
