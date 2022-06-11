@@ -1,5 +1,10 @@
 # Anleitung zum erweitern des Rauchmelders mit zusätzlichen Sensoren
 
+Es wird keine Haftung bei beschädigung und fehlfunktionen des Melders übernommen !
+
+Diese Anleitung ist vollkommen optional und ist nicht notwendig,
+durch den einbau ist die Funktion nicht beeinträchtigt da genug Platz vorhanden ist.
+
 Material :
 
 4x 30cm 2x0,6 Adern
@@ -25,3 +30,22 @@ Material :
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-06.jpg" width="200px" height="200px">
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-07.jpg" width="200px" height="200px">
 
+## Rauchmelderdeckel vorbereiten - Positionen sollten eingehalten werden (Platz)
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-08.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-09.jpg" width="200px" height="200px">
+
+## Kabelverlegung und Funktionstest
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-10.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-11.jpg" width="200px" height="200px">
+
+## Kabelverlegung und Zusammenbau
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-12.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-13.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-14.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-15.jpg" width="200px" height="200px">
+
+## Einbau Platine und Anschlussvorbereitungen
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-16.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-17.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-18.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-19.jpg" width="200px" height="200px">
