@@ -11,6 +11,7 @@ Material :
 1x BME 280 Sensor
 
 ## Kabel vorbereiten und an den Sensoren / LED anlöten
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-01.jpg" width="100px" height="100px">
 ![](https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-01.jpg =250x250)
 ![](https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-02.jpg)
 ![](https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-03.jpg)
