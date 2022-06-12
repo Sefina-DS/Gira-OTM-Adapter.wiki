@@ -15,3 +15,10 @@ Es fehlen noch Bauteile die Sie selber besorgen müssen :
 1x 3 Pol. DIP Schalter [-> Conrad <-](https://www.conrad.de/de/p/tru-components-dsr-03-dip-schalter-polzahl-num-3-slide-type-1-st-704837.html)
 
 1x Switch [-> Amazon <-](https://www.amazon.de/Youmile-100er-Pack-Miniatur-Mikro-Taster-Tastschalter-Qualit%C3%A4tsschalter-Miniature-6-x-5-mm/dp/B07Q1BXV7T/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=RRXITVWKKBOK&keywords=2%2C54+taster&qid=1655029112&sprefix=2+54+taster%2Caps%2C83&sr=8-3)
+
+1x Stiftleiste 2 x 7 x 2,54 x 19 [-> Amazon <-](https://www.amazon.de/sourcing-map-Zweireihig-Stiftleiste-Stiftleisten-Black-Silver-Tone/dp/B07H3SG37H)
+
+Zum Programmieren (Optional)
+
+
+
