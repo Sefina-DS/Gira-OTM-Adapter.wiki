@@ -37,7 +37,7 @@ Sind die [Datein](https://github.com/Sefina-DS/Gira-OTM-Adapter/tree/main/Data) 
 
 Ein klick auf "Submit" werden die Einstellungen bis zum nächsten neustart gespeichert.
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-05.PNG">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-05.PNG" width="300px">
 
 Danach "geänderte Config übertragen und Modul neustarten !" drücken.
 
