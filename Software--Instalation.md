@@ -21,4 +21,18 @@ Sind die [Datein](https://github.com/Sefina-DS/Gira-OTM-Adapter/tree/main/Data) 
  
 ### W-Lan configurieren
 
+Über die IP : 10.50.0.1 kommt ihr nun auf die Config- Seite.
+
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-04.PNG">
+
+Über den Reiter Netzwerk könnt ihr nun W-Lan SSID aus den gefundenen auswählen und das Passwort eintragen.
+
+Ein klick auf "Submit" werden die Einstellungen bis zum nächsten neustart gespeichert.
+
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-05.PNG">
+
+Danach "geänderte Config übertragen und Modul neustarten !" drücken.
+
+
+
+Der ESP startet neu und wählt sich in das eingestellte W-Lan ein.
