@@ -34,4 +34,4 @@ Für Erweiterungen
 
 Die Stiftleisten sind für die Spannungsversorgung und die Komunikation mit den Rauchmelder verantwortlich,
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-02.jpg" width="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-02.jpg" width="400px">
