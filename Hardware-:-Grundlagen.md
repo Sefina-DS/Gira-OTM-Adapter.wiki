@@ -14,6 +14,7 @@ Um den Rauchmelder zu vernetzen (mit der Platine) benötigen wir :
 ### Erklärung
 
 Da der verbaute ESP ein höheren Strombedarf hat, als ein Funkmodul benötigen Wir eine externe Spannungsquelle.
+
 Der verbaute 9V Block dient dann als Notfall Batterie die ca. 4 Tage hält.
 
 Die Spannungsversorgung ist mit 12V anzunehmen.
