@@ -2,7 +2,7 @@
 
 Die Software "[Flash Download Tools](https://www.espressif.com/en/support/download/other-tools)" kann man nutzen um die "[Firmware.bin](https://github.com/Sefina-DS/Gira-OTM-Adapter/tree/main/Firmware)" auf dem ESP zu flashen.
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-01.JPG">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-01.JPG" width="250px" height="250px">
 
 der Jumper auf der Platine wird benötigt wenn man die 3,3V des Flshers nutzen möchte. Zu empfehlen ist es die Platine direkt in den Melder zu flashen und die Stromversorgung des Melders zu nutzen.
 
