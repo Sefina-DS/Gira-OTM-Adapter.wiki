@@ -19,4 +19,7 @@ Der verbaute 9V Block dient dann als Notfall Batterie die ca. 4 Tage hält.
 
 Die Spannungsversorgung ist mit 12V anzunehmen.
 
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/01-Grundausstattung-02.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/01-Grundausstattung-03.jpg" width="200px" height="200px">
+
 Achten Sie auf ein Stabiles Schaltnetzteil da der Melder EMV Probleme erkennt und es als Störung ausgibt.
