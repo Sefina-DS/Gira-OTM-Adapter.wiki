@@ -15,3 +15,8 @@ Ihr müsst euch nun mit dem W-Lan verbinden und die IP anwählen.
 
 Ist auf den ESP keine config.html datei vorhanden geht der ESP in den Notbetrieb sodas man die Datei hochladen kann
 
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-03.PNG">
+
+Sind die [Datein](https://github.com/Sefina-DS/Gira-OTM-Adapter/tree/main/Data) hochgeladen, kann der ESP mit ein druck auf den Taster neugestartet werden. Dieser wird wieder ein W-Lan zum configurieren erstellen. Der Name wird sich nicht ändern.
+ 
+
