@@ -1,0 +1,1 @@
+# Anleitung zu erhalt der Platine und Anpassung
