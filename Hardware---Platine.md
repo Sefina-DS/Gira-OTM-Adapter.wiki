@@ -20,5 +20,12 @@ Es fehlen noch Bauteile die Sie selber besorgen müssen :
 
 Zum Programmieren (Optional)
 
+1x USB zu TTL Konverter [-> Amazon <-](https://www.amazon.de/AZDelivery-Konverter-kompatibel-Arduino-inklusive/dp/B089QJZ51Z/ref=sr_1_3?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1HKR209V667K1&keywords=CP2102+USB+zu+TTL+Konverter&qid=1655030866&sprefix=cp2102+usb+zu+ttl+konverter%2Caps%2C76&sr=8-3)
 
+1x Stiftleiste 1 x 2 x 2,54 und 1 x 4 x 2,54 [-> Amazon <-](https://www.amazon.de/Pin-Stiftleiste-40-Wege-Pitch-Streifen-5-polig-vergoldet/dp/B00QXBRCKG/ref=sr_1_3?keywords=stiftleiste+2%2C54&qid=1655030292&sr=8-3)
 
+JST Buchsen/Stecker (Achtung Zange benötigt) [-> Amazon <-](https://www.amazon.de/beihuazi%C2%AE-Steckverbinder-Connector-M%C3%A4nnlich-Weiblich/dp/B087LSB7ZD/ref=sr_1_6?__mk_de_DE=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2JOU1MBK4EX5E&keywords=JST+buchse+2%2C54&qid=1655030542&sprefix=jst+%2Caps%2C60&sr=8-6)
+
+Für Erweiterungen
+
+1x Stiftleiste 1 x 8 x 2,54 gebogen [-> Amazon <-](https://www.amazon.de/10x-54mm-Stiftleiste-einreihig-gewinkelt/dp/B075MD9N43/ref=sr_1_6?crid=12WXY1EGABMY3&keywords=stiftleiste+gewinkelt+2%2C54&qid=1655030717&sprefix=stiftleiste+gewinkelt%2Caps%2C83&sr=8-6)
