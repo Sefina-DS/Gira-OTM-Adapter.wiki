@@ -29,3 +29,7 @@ JST Buchsen/Stecker (Achtung Zange benötigt) [-> Amazon <-](https://www.amazon.
 Für Erweiterungen
 
 1x Stiftleiste 1 x 8 x 2,54 gebogen [-> Amazon <-](https://www.amazon.de/10x-54mm-Stiftleiste-einreihig-gewinkelt/dp/B075MD9N43/ref=sr_1_6?crid=12WXY1EGABMY3&keywords=stiftleiste+gewinkelt+2%2C54&qid=1655030717&sprefix=stiftleiste+gewinkelt%2Caps%2C83&sr=8-6)
+
+### Platine zusammenbau
+
+
