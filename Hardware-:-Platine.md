@@ -4,7 +4,7 @@ Ich empfehle den Platinenhersteller [JLCPCB](https://jlcpcb.com/), unter [Platin
 
 Sie erhalten dann :
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/01-Grundausstattung-01.jpg" width="200px" height="200px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-01.jpg" width="200px" height="200px">
 
 Es fehlen noch Bauteile die Sie selber besorgen müssen :
 
