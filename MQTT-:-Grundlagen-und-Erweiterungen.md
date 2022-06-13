@@ -8,3 +8,7 @@
 * Unter "Melder- Topic" können wir das Topic für diesen Melder eintragen, dass kann frei gewählt werden und ist zur Einteilung der Melder nutzbar
 
 ### MQTT Topics und Funktionen Beispiel : Rauchmelder/ESP-12586868/
+
+> Rauchmelder/ESP-12586868/Melder-Diagnose/
+>
+>> test
