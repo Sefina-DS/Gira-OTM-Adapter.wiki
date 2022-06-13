@@ -23,6 +23,10 @@
 >>
 >> Batteriespannung | Zahl (Gemessener Wert des 9V Blockes des Melders)
 >>
+>> Verschmutzung_% | Zahl (Ausgelesener Wert des Melders)
+>>
+>> Rauchkammerwert | Zahl (Ausgelesener Wert des Melders)
+>>
 >> Anzahl_Optisch-Alarm | Zahl (Zähler für Lokale Optische Alarme)
 >>
 >> Anzahl_Temperatur-Alarm | Zahl (Zähler für Lokale Temperatur Alarme)
@@ -36,8 +40,4 @@
 >> Anzahl_Test-Alarm_Kabel | Zahl (Zähler für Testalarme über Stützklemme des Melders)
 >>
 >> Anzahl_Test-Alarm_Funk | Zahl (Zähler für Testalarme über Modulsteckplatz des Melders)
->>
->> Anzahl_Draht_Alarm | Zahl (Zähler für Testalarme über Taster des Melders)
->>
->> Anzahl_Test-Alarm_Local | Zahl (Zähler für Testalarme über Taster des Melders)
 >>
