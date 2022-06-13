@@ -52,3 +52,20 @@
 >> Betriebsstunden | Zahl (Gerechneter Wert seit Start / Reboot)
 >>
 >> Online | true/false (derzeitiger Wert der Verbindung)
+>>
+> Rauchmelder/ESP-12586868/Melder-Status/ (Werte aus dem Melder können NICHT geändert werden)
+>
+>> Alarm-Funk | true/false (derzeitig im Alarm- Status über dem Modulsteckplatz des Melders)
+>>
+>> Alarm-Optisch | true/false (derzeitig im Alarm- Status über den Optischen Sensor des Melders)
+>>
+>> Alarm-Thermisch | true/false (derzeitig im Alarm- Status über die Temperatursensoren des Melders)
+>>
+>> Testalarm-Funk | true/false (derzeitig im Testalarm- Status über dem Modulsteckplatz des Melders)
+>>
+>> Taster_Melder | true/false (derzeitig gedrückter Knopf am Melder)
+>>
+>> Komunikation | true/false (Status der Komunikation zwischen Adapter und Melder)
+>>
+>> Meldegruppe | Zahl (Zugehörige Meldegruppe des Melders)
+>>
