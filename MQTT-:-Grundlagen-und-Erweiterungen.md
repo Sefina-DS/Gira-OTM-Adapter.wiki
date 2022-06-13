@@ -7,11 +7,11 @@
 * Unter "Grund- Topic" (Standard ist Rauchmelder) benötigen wir ein Übergeordnetes Topic unter dem wir alle Melder und -WICHTIG- alle Melder Gruppen und Alarmierungsgruppen finden (Das Topic muss bei allen Meldern gleich sein!)
 * Unter "Melder- Topic" können wir das Topic für diesen Melder eintragen, dass kann frei gewählt werden und ist zur Einteilung der Melder nutzbar
 
-### MQTT Topics und Funktionen Beispiel : Rauchmelder/ESP-12586868/
+### MQTT Topics und Funktionen Beispiel: Rauchmelder/ESP-12586868/
 
 > Rauchmelder/ESP-12586868/Melder-Diagnose/ (werden direkt aus dem Melder ausgelesen)
 >
->> Spannungsversorgung Ext. | true / false (Spannungversorgung über Stützklemme)
+>> Spannungsversorgung Ext. | true / false (Spannung Versorgung über Stützklemme)
 >>
 >> Betriebsstunden | Zahl (Betriebsstunden seit dem der Melder läuft)
 >>
@@ -65,7 +65,7 @@
 >>
 >> Taster_Melder | true/false (derzeitig gedrückter Knopf am Melder)
 >>
->> Komunikation | true/false (Status der Komunikation zwischen Adapter und Melder)
+>> Kommunikation | true/false (Status der Kommunikation zwischen Adapter und Melder)
 >>
 >> Meldegruppe | Zahl (Zugehörige Meldegruppe des Melders)
 >>
@@ -73,7 +73,7 @@
 >
 >> Alarm-Funk | true/false (Zum auslösen des Alarmsignales über den Adapter)
 >>
->> Melder_Finden | true/false (Leises permanentes pipen zum lokaliesieren des Melders)
+>> Melder_Finden | true/false (Leises permanentes piepen zum Lokalisieren des Melders)
 >>
 >> Testalarm-Funk | true/false (Auslösen des Testalarmes über den Adapter)
 >>
