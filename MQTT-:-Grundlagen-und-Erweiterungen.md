@@ -12,3 +12,32 @@
 > Rauchmelder/ESP-12586868/Melder-Diagnose/ (werden direkt aus dem Melder ausgelesen)
 >
 >> Spannungsversorgung Ext. | true / false (Spannungversorgung über Stützklemme)
+>>
+>> Betriebsstunden | Zahl (Betriebsstunden seit dem der Melder läuft)
+>>
+>> Seriennummer | String (Ausgelesene Seriennummer des Melders)
+>>
+>> Temperatur-1 | Zahl (Temperatursensor 1 - gemessener Wert)
+>>
+>> Temperatur-2 | Zahl (Temperatursensor 2 - gemessener Wert)
+>>
+>> Batteriespannung | Zahl (Gemessener Wert des 9V Blockes des Melders)
+>>
+>> Anzahl_Optisch-Alarm | Zahl (Zähler für Lokale Optische Alarme)
+>>
+>> Anzahl_Temperatur-Alarm | Zahl (Zähler für Lokale Temperatur Alarme)
+>>
+>> Anzahl_Alarm_Kabel | Zahl (Zähler für Alarme über Stützklemme des Melders)
+>>
+>> Anzahl_Alarm_Funk | Zahl (Zähler für Alarme über Modulsteckplatz des Melders)
+>>
+>> Anzahl_Test-Alarm_Local | Zahl (Zähler für Testalarme über Taster des Melders)
+>>
+>> Anzahl_Test-Alarm_Kabel | Zahl (Zähler für Testalarme über Stützklemme des Melders)
+>>
+>> Anzahl_Test-Alarm_Funk | Zahl (Zähler für Testalarme über Modulsteckplatz des Melders)
+>>
+>> Anzahl_Draht_Alarm | Zahl (Zähler für Testalarme über Taster des Melders)
+>>
+>> Anzahl_Test-Alarm_Local | Zahl (Zähler für Testalarme über Taster des Melders)
+>>
