@@ -97,9 +97,20 @@
 >>
 >>> Spannungsversorgung Exter | Zahl (Berechneter Spannungswert über die Stützklemme)
 >>>
->> Rauchmelder/ESP-12586868/Erweiterungen/Lichtsensor (Lichtsensor modifikation)
+>> Rauchmelder/ESP-12586868/Erweiterungen/Lichtsensor (Lichtsensor Modifikation)
 >>
 >>> Lichtzahl | Zahl (gemessener Analoger Wert)
 >>>
 >>> Lichtwert | Zahl (Umgewandelter % Wert für die Helligkeit)
 >>>
+
+### MQTT Topics - Gruppenfunktionen: Rauchmelder/Gruppen-Steuerung/
+
+> Rauchmelder/Gruppen-Steuerung/0/ (Gruppe, die immer vorhanden ist / wird bei neuer Gruppenzugehörigkeit erstellt)
+>
+>> Alarm | true/false (Auslössung des Hauptalarmes aller Melder in der Gruppe / Resetten bei Umstellung auf false)
+>>
+>> Testalarm | true/false (Auslössung des Testalarmes aller Melder in der Gruppe / Resetten bei Umstellung auf false)
+>>
+>> Melder_Finden | true/false (Leises permanentes piepen zum Lokalisieren aller Melder der Gruppe)
+>>
