@@ -1,5 +1,3 @@
-### Hier erfahren Sie alles was Wichtig ist.
-
 ### Erstinbetriebnahme
 
 [Hardware - Grundlagen](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Hardware-:-Grundlagen)
@@ -8,6 +6,9 @@
 
 [Software - Flashen + Inbetriebnahme](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Software-:-Erstinbetriebnahme)
 
+### Einstellungen
+
+[MQTT - Grundlagen und Erweiterungen](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/MQTT-:-Grundlagen-und-Erweiterungen)
 
 ### Zusätzliche Sensoren
 
