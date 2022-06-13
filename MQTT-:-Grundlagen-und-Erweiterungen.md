@@ -41,3 +41,14 @@
 >>
 >> Anzahl_Test-Alarm_Funk | Zahl (Zähler für Testalarme über Modulsteckplatz des Melders)
 >>
+> Rauchmelder/ESP-12586868/ESP-Status/ (Werte des ESP´s)
+>
+>> ESP-ID | String (Einmalige ID des ESP´s (anhand der Mac erstellt))
+>>
+>> Mac Adresse | String (Mac Adresse des W-Lan Modules)
+>>
+>> IP Adresse | String (Derzeitige IP Adresse des ESP´s)
+>>
+>> Betriebsstunden | Zahl (Gerechneter Wert seit Start / Reboot)
+>>
+>> Online | true/false (derzeitiger Wert der Verbindung)
