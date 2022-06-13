@@ -1,11 +1,11 @@
 # Anleitung zum erweitern des Rauchmelders mit zusätzlichen Sensoren
 
-# Es wird keine Haftung bei beschädigung und fehlfunktionen des Melders übernommen !
+# Es wird keine Haftung bei Beschädigung und Fehl Funktionen des Melders übernommen!
 
 Diese Anleitung ist vollkommen optional und ist nicht notwendig,
-durch den einbau ist die Funktion nicht beeinträchtigt da genug Platz vorhanden ist.
+durch den Einbau ist die Funktion nicht beeinträchtigt da genug Platz vorhanden ist.
 
-## Material :
+## Material:
 
 4x 30cm 2x0,6 Adern
 
@@ -20,7 +20,7 @@ durch den einbau ist die Funktion nicht beeinträchtigt da genug Platz vorhanden
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-02.jpg" width="200px" height="200px">
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-03.jpg" width="200px" height="200px">
 
-## Als Difusor für die LED 1,5cm Heisskleberpatrone abschneiden und ein 5mm Loch bohren
+## Als Diffusor für die LED 1,5cm Heisskleberpatrone abschneiden und ein 5mm Loch bohren
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-04.jpg" width="200px" height="200px">
 
 ## LED einbauen, Kabel anlöten und sauber isolieren
@@ -30,7 +30,7 @@ durch den einbau ist die Funktion nicht beeinträchtigt da genug Platz vorhanden
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-06.jpg" width="200px" height="200px">
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-07.jpg" width="200px" height="200px">
 
-## Rauchmelderdeckel vorbereiten - Positionen sollten eingehalten werden (Platz)
+## Rauchmelder Deckel vorbereiten - Positionen sollten eingehalten werden (Platz)
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-08.jpg" width="200px" height="200px">
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/05-Erweiterung-09.jpg" width="200px" height="200px">
 
