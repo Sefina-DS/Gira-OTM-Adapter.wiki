@@ -9,6 +9,6 @@
 
 ### MQTT Topics und Funktionen Beispiel : Rauchmelder/ESP-12586868/
 
-> Rauchmelder/ESP-12586868/Melder-Diagnose/
+> Rauchmelder/ESP-12586868/Melder-Diagnose/ (werden direkt aus dem Melder ausgelesen)
 >
->> test
+>> Spannungsversorgung Ext. | true / false (Spannungversorgung über Stützklemme)
