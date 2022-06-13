@@ -79,3 +79,27 @@
 >>
 >> Reset_Test|Funk_Alarme | true/false (stummschalten von Test und Funk - Alarme)
 >>
+> Rauchmelder/ESP-12586868/Erweiterungen/ (Topic für Erweiterungsfunktionen)
+>
+>> Rauchmelder/ESP-12586868/Erweiterungen/BME-280 (BME-280 Sensor)
+>>
+>>> Status | String (Status über den BME-280 Sensor)
+>>>
+>>> Temperatur | Zahl (Temperatur auf 0,1 Wert)
+>>>
+>>> Druck | Zahl (Luftdruck)
+>>>
+>>> Feuchte | Zahl (Luftfeuchtigkeit in %)
+>>>
+>>> Meter über Meeresspiegel | Zahl (Berechneter Wert anhand des Druckes)
+>>>
+>> Rauchmelder/ESP-12586868/Erweiterungen/UB-Ext (Spannungsteiler)
+>>
+>>> Spannungsversorgung Exter | Zahl (Berechneter Spannungswert über die Stützklemme)
+>>>
+>> Rauchmelder/ESP-12586868/Erweiterungen/Lichtsensor (Lichtsensor modifikation)
+>>
+>>> Lichtzahl | Zahl (gemessener Analoger Wert)
+>>>
+>>> Lichtwert | Zahl (Umgewandelter % Wert für die Helligkeit)
+>>>
