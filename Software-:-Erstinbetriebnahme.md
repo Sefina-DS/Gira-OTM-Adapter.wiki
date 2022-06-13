@@ -1,6 +1,6 @@
 ### flashen der Firmware .bin
 
-Die Software "[Flash Download Tool] (https://www.espressif.com/en/support/download/other-tools)" kann man nutzen um die "[Firmware.bin] (https://github.com/Sefina-DS/Gira-OTM-Adapter/tree/main/Firmware)" auf dem ESP zu flashen.
+Die Software "[Flash Download Tool](https://www.espressif.com/en/support/download/other-tools)" kann man nutzen um die "[Firmware.bin](https://github.com/Sefina-DS/Gira-OTM-Adapter/tree/main/Firmware)" auf dem ESP zu flashen.
 
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/03-Erstinbetriebnahme-01.JPG" width="600px">
 
