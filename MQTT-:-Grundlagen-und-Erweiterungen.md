@@ -69,3 +69,13 @@
 >>
 >> Meldegruppe | Zahl (Zugehörige Meldegruppe des Melders)
 >>
+> Rauchmelder/ESP-12586868/Melder-Steuern/ (Zum steuern des Melders)
+>
+>> Alarm-Funk | true/false (Zum auslösen des Alarmsignales über den Adapter)
+>>
+>> Melder_Finden | true/false (Leises permanentes pipen zum lokaliesieren des Melders)
+>>
+>> Testalarm-Funk | true/false (Auslösen des Testalarmes über den Adapter)
+>>
+>> Reset_Test|Funk_Alarme | true/false (stummschalten von Test und Funk - Alarme)
+>>
