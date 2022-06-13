@@ -4,3 +4,4 @@
 
 * Unter "IP Broker" tragen wir die IP des MQTT-Brokers ein
 * Unter "Port Broker" tragen wir den Port des Brokers ein mit dem wir uns conecten
+* Unter "Grund- Topic" (Standart ist Rauchmelder) benötigen wir ein Übergeordnetes Topic unter dem wir alle Melder und -WICHTIG- alle Meldergruppen und Alarmierungsgruppen finden
