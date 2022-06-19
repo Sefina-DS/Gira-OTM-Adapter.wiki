@@ -10,6 +10,9 @@
 
 [MQTT - Grundlagen und Erweiterungen](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/MQTT-:-Grundlagen-und-Erweiterungen)
 
+[Melder - Alarmierungsgruppen](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Sonderfunktionen-:-Melder-und-Alarmierungsgruppen)
+
 ### Zusätzliche Sensoren
 
 [Hardware - Zusätzliche Sensoren](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Hardware-:-Zus%C3%A4tzliche-Sensoren)
+
