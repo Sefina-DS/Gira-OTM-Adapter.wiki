@@ -1,4 +1,4 @@
-### MQTT Einstellungen
+### Alarmierungsgruppen Einstellungen
 
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/07-Sonderfunktionen-Alarmierungsgruppen-01.JPG" width="800px">
 
