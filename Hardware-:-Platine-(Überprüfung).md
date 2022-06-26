@@ -1,6 +1,7 @@
 # Anleitung zur überprüfung der Platine
 
-Da der Melder gegen Kurzschlüsse nicht wirklich gesichert ist (gegen verpolen wiederum schon)
+Da der Melder gegen Kurzschlüsse nicht wirklich gesichert ist (gegen verpolen wiederum schon),
+
 sollte nach den Lötarbeiten an den Stiftleisten eine Messtechnische Überprüfung durchgeführt werden !
 
 
