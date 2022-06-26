@@ -11,6 +11,10 @@ Volgende Werte sollten mit einen Multimeter (Wiederstände) ermittelt werden.
 
 Die Pinbelegung ist wie im Schaltplan ebenfalls zu finden.
 
+0 (KS) ist ein Kurzschluss (direkte Verbindung)
+
+- (DB) ist ein Drahtbruck (Wiederstand geht ins Unendliche, keine Verbindung)
+
 <table>
   <tr>
     <th>Pin A</th>
