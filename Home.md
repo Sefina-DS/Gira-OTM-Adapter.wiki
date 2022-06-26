@@ -4,6 +4,8 @@
 
 [Hardware - Platine](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Hardware-:-Platine)
 
+[Hardware - Platine (Überprüfung)](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Hardware-:-Platine-(Überprüfung))
+
 [Software - Flashen + Inbetriebnahme](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Software-:-Erstinbetriebnahme)
 
 ### Einstellungen
