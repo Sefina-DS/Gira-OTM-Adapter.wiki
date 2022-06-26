@@ -21,4 +21,139 @@ Die Pinbelegung ist wie im Schaltplan ebenfalls zu finden.
     <td>10</td>
     <td>0 (KS)</td>
   </tr>
+  <tr align="center">
+    <td>7</td>
+    <td>8</td>
+    <td>0 (KS)</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>6</td>
+    <td>0 (KS)</td>
+  </tr>
+  <tr align="center">
+    <td>3</td>
+    <td>4</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>1</td>
+    <td>2</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>11</td>
+    <td>12 k</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>9</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>7</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>5</td>
+    <td>24 k</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>4</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>3</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>2</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>13</td>
+    <td>1</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>11</td>
+    <td>9</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>11</td>
+    <td>7</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>11</td>
+    <td>5</td>
+    <td>12 k</td>
+  </tr>
+  <tr align="center">
+    <td>11</td>
+    <td>4</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>11</td>
+    <td>3</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>11</td>
+    <td>2</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>11</td>
+    <td>1</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>9</td>
+    <td>7</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>7</td>
+    <td>5</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>4</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>5</td>
+    <td>3</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>2</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>4</td>
+    <td>1</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>3</td>
+    <td>2</td>
+    <td>- (DB)</td>
+  </tr>
+  <tr align="center">
+    <td>3</td>
+    <td>1</td>
+    <td>- (DB)</td>
+  </tr>
 </table>
