@@ -12,25 +12,13 @@ Die Pinbelegung ist wie im Schaltplan ebenfalls zu finden.
 
 <table>
   <tr>
-        <th>
-            Pin A
-        </th>
-        <th>
-            Pin B
-        </th>
-        <th>
-            Wiederstand in Ohm
-        </th>
+    <th>Pin A</th>
+    <th>Pin B</th>
+    <th>Wiederstand in Ohm</th>
   </tr>
-  <tr>
-        <td>
-            9
-        </td>
-        <td>
-            10
-        </td>
-        <td>
-            0 (KS)
-        </td>
+  <tr align="center">
+    <td>9</td>
+    <td>10</td>
+    <td>0 (KS)</td>
   </tr>
 </table>
