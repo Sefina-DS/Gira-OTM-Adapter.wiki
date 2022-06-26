@@ -65,3 +65,7 @@ Die DIP Schalter sind für bestimmte Modi,
 3: Werks resett aller Einstellungen
 
 <img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-08.jpg" width="400px">
+
+### Überprüfung der Platine :
+
+[Hardware - Platine (Überprüfung)](https://github.com/Sefina-DS/Gira-OTM-Adapter/wiki/Hardware-:-Platine-(Überprüfung))
