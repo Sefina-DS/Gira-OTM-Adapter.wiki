@@ -4,7 +4,7 @@ Ich empfehle den Platinen Hersteller [JLCPCB](https://jlcpcb.com/), unter [Plati
 
 Sie erhalten dann:
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-01.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-01.jpg" width="400px">
 
 Es fehlen noch Bauteile, die Sie selbst besorgen müssen:
 
@@ -34,29 +34,29 @@ Für Erweiterungen
 
 Die Stiftleisten sind für die Spannungsversorgung und die Kommunikation mit dem Rauchmelder verantwortlich,
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-02.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-02.jpg" width="400px">
 
 Der TSR 2433 regelt die Spannung, die von dem Melder kommt auf die benötigten 3,3V, in Verbindung mit den Kondensatoren und der Spule ist für eine stabile Spannungsversorgung gesorgt,
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-03.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-03.jpg" width="400px">
 
 Ich nutze als Programmierschnittstelle eine Verpolsichere 4 Pin-Buchse,
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-04.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-04.jpg" width="400px">
 
 der Taster ist zum Resetten des ESP´s,
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-05.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-05.jpg" width="400px">
 
 die Jumperpins ist zum Aktivieren der Spannungsversorgung über das Programmierinterface,
 
 ### ACHTUNG nicht Fremdversorgungen und Jumper gleichzeitig nutzen!
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-06.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-06.jpg" width="400px">
 
 Die Stiftleiste ist für die Externe LED, Lichtsensor und ein BME 280 zur Raumluftüberwachung,
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-07.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-07.jpg" width="400px">
 
 Die DIP Schalter sind für bestimmte Modi,
 
@@ -64,7 +64,7 @@ Die DIP Schalter sind für bestimmte Modi,
 2: W-Lan Access Point Modus
 3: Werks resett aller Einstellungen
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/02-Platine-08.jpg" width="400px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/02-Platine-08.jpg" width="400px">
 
 ### Überprüfung der Platine :
 
