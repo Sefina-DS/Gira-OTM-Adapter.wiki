@@ -1,6 +1,6 @@
 ### Alarmierungsgruppen Einstellungen
 
-<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/Bilder/07-Sonderfunktionen-Alarmierungsgruppen-01.JPG" width="800px">
+<img src="https://github.com/Sefina-DS/Gira-OTM-Adapter/blob/main/pictures/07-Sonderfunktionen-Alarmierungsgruppen-01.JPG" width="800px">
 
 Ab jetzt gibt es unter Meldegruppen auf die Option Alarmierungsgruppen.
 
