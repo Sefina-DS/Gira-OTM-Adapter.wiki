@@ -13,3 +13,8 @@ Das Deaktivieren geht ebenfalls mit einem Tastendruck auf einen Melder der berei
 Das unterteilen kann mit Freizeichen, Komas, Enter usw. erfolgen. Der ESP wird dann als Teilung ein „;“ nutzen.
 
 Sollte man die Eigene Meldegruppe nicht eintragen so wird der Adapter diese Automatisch am Ende anfügen.
+
+
+Die Meldegruppe 0 ist als Grundgruppe eingepflegt.
+
+Auf diese schaut jeder Melder um eine Grundalarmierung zu gewährleisten.
